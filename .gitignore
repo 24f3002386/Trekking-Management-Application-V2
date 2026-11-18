@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+venv/
+.env
+backend/instance/
+backend/tma.db
+backend/exports/
+
+# Vue / Node
+frontend/node_modules/
+frontend/dist/
+
+# Redis / Celery
+*.rdb
+celerybeat-schedule*
+
+# OS / editor
+.DS_Store
+.vscode/
