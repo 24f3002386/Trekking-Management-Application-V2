@@ -1,0 +1,150 @@
+/* TrekMate theme - same look as the MAD1 TrekMate project (yellow, white and black) */
+:root {
+  --tma-yellow: #FFC400;
+  --tma-yellow-dark: #E0A800;
+  --tma-black: #1A1A1A;
+  --tma-white: #FFFFFF;
+  --tma-offwhite: #F9F9F7;
+  --tma-grey-border: #E5E5E0;
+  --tma-grey-text: #555555;
+}
+
+body {
+  background-color: var(--tma-offwhite);
+  color: var(--tma-black);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+/* Top navbar */
+.navbar-tma { background-color: var(--tma-black); border-bottom: 3px solid var(--tma-yellow); }
+.navbar-tma .navbar-brand { color: var(--tma-yellow) !important; font-weight: 700; letter-spacing: .5px; }
+.navbar-tma .nav-link { color: var(--tma-white) !important; }
+.navbar-tma .nav-link:hover,
+.navbar-tma .nav-link.router-link-active { color: var(--tma-yellow) !important; }
+.badge-role { background-color: var(--tma-yellow); color: var(--tma-black); font-weight: 600; }
+.navbar-tma .btn-outline-tma { border-color: var(--tma-yellow); color: var(--tma-white); }
+
+/* Buttons: yellow is the main action colour, black on hover */
+.btn-tma, .btn-primary, .btn-success {
+  --bs-btn-color: var(--tma-black);
+  --bs-btn-bg: var(--tma-yellow);
+  --bs-btn-border-color: var(--tma-yellow);
+  --bs-btn-hover-color: var(--tma-yellow);
+  --bs-btn-hover-bg: var(--tma-black);
+  --bs-btn-hover-border-color: var(--tma-black);
+  --bs-btn-active-color: var(--tma-yellow);
+  --bs-btn-active-bg: var(--tma-black);
+  --bs-btn-active-border-color: var(--tma-black);
+  --bs-btn-disabled-color: var(--tma-black);
+  --bs-btn-disabled-bg: #e9d07a;
+  --bs-btn-disabled-border-color: #e9d07a;
+  font-weight: 600;
+}
+.btn-outline-tma {
+  --bs-btn-color: var(--tma-black);
+  --bs-btn-border-color: var(--tma-black);
+  --bs-btn-hover-color: var(--tma-black);
+  --bs-btn-hover-bg: var(--tma-yellow);
+  --bs-btn-hover-border-color: var(--tma-yellow);
+  font-weight: 600;
+}
+
+/* Tables: black header with yellow text */
+.table-dark { --bs-table-bg: var(--tma-black); --bs-table-color: var(--tma-yellow); --bs-table-border-color: #333; }
+.table-tma thead { background-color: var(--tma-black); color: var(--tma-yellow); }
+.table-tma tbody tr:hover { background-color: #FFF7DA; }
+
+/* Cards */
+.card-tma {
+  background-color: var(--tma-white);
+  border: 1px solid var(--tma-grey-border);
+  border-radius: .6rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,.06);
+}
+.card-tma:hover { border-color: var(--tma-yellow); transition: border-color .2s ease-in-out; }
+.tma-card-header {
+  background-color: var(--tma-black);
+  color: var(--tma-yellow);
+  padding: 12px 16px;
+  border-radius: .6rem .6rem 0 0;
+  border-bottom: 3px solid var(--tma-yellow);
+}
+
+/* Stat cards on dashboards */
+.stat-card, .tma-stat {
+  background-color: var(--tma-white);
+  border: 1px solid var(--tma-grey-border);
+  border-left: 5px solid var(--tma-yellow);
+  border-radius: .5rem;
+  padding: 1.2rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,.06);
+}
+.stat-number { font-size: 2rem; font-weight: 700; color: var(--tma-black); }
+.stat-label { color: var(--tma-grey-text); font-size: .9rem; text-transform: uppercase; letter-spacing: .04em; }
+
+/* Status badges (same colours as MAD1) */
+.badge-open, .badge-approved, .badge-active { background-color: #2ecc71; color: #06210f; }
+.badge-closed, .badge-blacklisted { background-color: #e74c3c; color: #fff; }
+.badge-pending { background-color: var(--tma-yellow); color: var(--tma-black); }
+.badge-completed { background-color: var(--tma-black); color: var(--tma-yellow); }
+.badge-cancelled { background-color: #b5b5b0; color: #1a1a1a; }
+.badge-booked { background-color: #EAF6FF; color: #0b4a75; border: 1px solid #9fd0f0; }
+.badge-started { background-color: #1f5fbf; color: #fff; }
+
+/* Forms */
+.form-control:focus, .form-select:focus {
+  border-color: var(--tma-yellow);
+  box-shadow: 0 0 0 .2rem rgba(255, 196, 0, .3);
+}
+label { color: var(--tma-black); font-weight: 500; }
+
+/* Login and register pages */
+.auth-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(180deg, #FFFDF5 0%, #F9F9F7 100%);
+}
+.auth-card {
+  background-color: var(--tma-white);
+  border: 1px solid var(--tma-grey-border);
+  border-top: 4px solid var(--tma-yellow);
+  border-radius: .75rem;
+  max-width: 430px;
+  width: 100%;
+  padding: 2.2rem;
+  box-shadow: 0 4px 16px rgba(0,0,0,.08);
+}
+.auth-card h1 { color: var(--tma-black); font-weight: 700; }
+
+a { color: var(--tma-black); text-decoration: underline; text-decoration-color: var(--tma-yellow); }
+a:hover { color: var(--tma-yellow-dark); }
+
+/* Footer */
+.footer-tma {
+  background-color: var(--tma-black);
+  border-top: 3px solid var(--tma-yellow);
+  color: #cfcfcf;
+  padding: 1rem 0;
+  margin-top: 3rem;
+}
+
+.text-secondary-tma { color: var(--tma-grey-text) !important; }
+.price { color: var(--tma-yellow-dark); font-weight: 700; }
+
+/* Hero banner (inspired by the discovery pages of trail and trip sites) */
+.tma-hero {
+  background: linear-gradient(135deg, #151515 0%, #2b381f 100%);
+  color: #fff;
+  border-radius: .75rem;
+  border-bottom: 4px solid var(--tma-yellow);
+  padding: 2rem;
+}
+.tma-hero h1, .tma-hero h2 { color: #fff; font-weight: 700; }
+.tma-hero p { color: #e6e6e6; margin-bottom: 0; }
+
+/* Trek cards: a little lift on hover, consistent spacing */
+.card-tma { transition: transform .15s ease, box-shadow .15s ease; }
+.card-tma:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.08); }
+.tma-meta { color: var(--tma-grey-text); font-size: .95rem; margin-bottom: .25rem; }
